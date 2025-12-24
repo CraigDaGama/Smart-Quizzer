@@ -1,24 +1,11 @@
-Perfect — thanks for pasting the updated README and clarifying 👍
-Since you’ve **switched from OpenAI → HuggingFace LLaMA**, and `config.py` is now safe, we just need to:
-
-1️⃣ Slightly **update your README** to reflect HuggingFace + LLaMA
-2️⃣ Adjust the **env section**
-3️⃣ Keep `.gitignore` clean (no need to ignore `config.py` anymore)
-
-Below is the **final polished version** of your README with those changes applied.
-
-You can replace your current README with this 👇
-
----
-
-# 🧠 SmartQuizzer
+# SmartQuizzer
 
 AI-powered quiz generator using **HuggingFace LLaMA models** and Streamlit.
 Upload PDFs and instantly get adaptive MCQ quizzes with explanations.
 
 ---
 
-## ✨ Features
+## Features
 
 * Upload PDF or enter a topic
 * AI-generated MCQs
@@ -29,7 +16,7 @@ Upload PDFs and instantly get adaptive MCQ quizzes with explanations.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1️⃣ Clone the repository
 
